@@ -54,15 +54,15 @@ A rack and pinion is a type of linear actuator that comprises a circular gear (t
 |SI.no|Questions  | Answers |   O   |   F   |   c  |
 |-----|-----------|---------|-------|-------|------|
 |1|Where will be the board going to fix?|on a stand|o|  
-|## 2|How much can it cost?|below RS.4000| || ||c|
+|2|How much can it cost?|below RS.4000|--|--|c|
 |3|Who else will use it?|teachers|o|
 |4|By which mean should it operate?|switch|o|
-|5|By which mean you would like to control it?|electrical|
-|6|what should be the minimum weight?|--|c|
+|5|By which mean you would like to control it?|electrical|o|
+|6|what should be the minimum weight?||--|--|c|
 |7|Which material should be used for cleaning|duster|o|
-|8|what is the maximum size of the machine|--|c|
-|9|What is the size of the board||--|c|
-|10|How should it be provided(electrically/manually)|electricity|F|
+|8|what is the maximum size of the machine||--|--|c|
+|9|What is the size of the board||--|--|c|
+|10|How should it be provided(electrically/manually)|electricity|--|F|--|
 
 OBJECTIVES
 1.	The device should perform the process of cleaning the board automatically
