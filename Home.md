@@ -46,5 +46,9 @@ A rack and pinion is a type of linear actuator that comprises a circular gear (t
  
 ## PROBLEM DEFINATION### 
 
-     
-     
+ ### 1.Need statement:"Automatic Whiteboard cleaner".
+### 2.Designers:VIKAS,BASVANAGOUDA,PRIYANKA,GAGAN
+### 3.Client:SANJEEV SIR.
+### 4.User:Teachers    
+    |QUESTIONS||ANSWERS||O.F.C.s|
+    |---------||-------||-------| 
