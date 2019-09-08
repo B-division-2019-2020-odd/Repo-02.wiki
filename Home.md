@@ -15,3 +15,32 @@ AIM OF OUR PROJECT
 The main aim of our project is to save energy and time. In earlier days writing is done on the sand, slate, walls, and chalkboard . its highly impossible to spend our time always in cleaning the board and absorbing dust. Instead of this, we can use automatic board cleaner
 INTRODUCTION
 In earlier days blackboards are used in classrooms for teaching, which generates a fair amount of dust, which causes respiratory problems to some people. To overcome this problem nowadays WHITE-BOARDS are used in most of the educational institutes. Nowadays most of the educational institutes use whiteboards as a writing medium. 
+
+Though the use of whiteboard is much better when compared to blackboard but cleaning it is as difficult as cleaning a blackboard. Not just that sometimes it is not possible to clean it perfectly, some marks are left behind. The use of duster to clean the whiteboard reduces the visual quality of it. Using hard materials to clean the board will reduce the smoothness of the surface and makes it even harder to clean the board. So to get rid of these problems we are introducing the AUTOMATIC WHITEBOARD CLEANER.
+AUTOMATIC WHITEBOARD CLEANER not just makes it easier clean but also saves time by making the process fast.
+
+#COMPONENTS
+Sl.No	Component	Mechanism/working principle	Link
+1	Board mounting system		
+2	Linear actuators	circular and linear motion	https://en.wikipedia.org/wiki/Linear_actuator
+
+3	wiping system	friction	
+4	control system	microcontroller	https://en.wikipedia.org/wiki/Microcontroller
+
+5			
+##1.mounting system: typically whiteboards are mounted to walls using mounting brackets and screws, in our project also we use these to set up our machine. On either side of the board, all other mechanical parts get support from it.
+ 
+2.Electric linear actuator
+ 
+Linear electric actuators are used to create linear motion, are usually comprised of an electric motor and a control system that converts electrical energy into torque. These mechanisms can be used to create very precise movements. For example, the rotary motion of an electric motor can be used to create precise linear motion through the use of a screw and nut assembly within a fixed housing. The motor rotates a screw within the housing causing the nut to move linearly along the threads.
+3.DC GEAR MOTOR
+ 
+DC Geared motor can be defined as an extension of DC motor which already had its Insight details. The speed of the motor is counted in terms of rotations of the shaft per minute and is termed as RPM. The gear assembly helps in increasing torque and reducing the speed.
+4.BEARING
+ 
+A bearing is a machine element that constrains relative motion to only the desired and reduces friction between moving parts. The design of bearing may, for example, provide for free linear movement of the moving part or free rotation around a fixed axis, or it may prevent a motion by controlling the vectors of normal forces that bear on the moving parts.
+RACK AND PINION
+ 
+A rack and pinion is a type of linear actuator that comprises a circular gear (the pinion) engaging a linear gear (the rack), which operate to translate rotational motion into linear motion. Driving the pinion into rotation causes the rack to be driven linearly. Driving the rack linearly will cause the pinion to be driven into a rotation.
+5.DUSTER
+ 
