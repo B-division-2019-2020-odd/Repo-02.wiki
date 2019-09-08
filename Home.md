@@ -70,3 +70,7 @@ OBJECTIVES
 3.	It should be portable. It should be as small as possible.
 4.	It should clean fast
 
+prioritized objectives
+
+| objectives | perform task | portable | cleaning speed | modular | total |
+|------------|--------------|----------|----------------|---------|-------|
