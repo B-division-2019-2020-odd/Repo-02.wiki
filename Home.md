@@ -63,14 +63,13 @@ A rack and pinion is a type of linear actuator that comprises a circular gear (t
 |8|what is the maximum size of the machine||--|--|c|
 |9|What is the size of the board||--|--|c|
 |10|How should it be provided(electrically/manually)|electricity|--|F|--|
-
-OBJECTIVES
+## OBJECTIVES
 1.	The device should perform the process of cleaning the board automatically
 2.	The device must be Modular. It should be able to use with any whiteboard i.e. it should be independent of board dimensions.
 3.	It should be portable. It should be as small as possible.
 4.	It should clean fast
 
-prioritized objectives
+## PRORITIZED OBJECTIVES
 
 | objectives | perform task | portable | cleaning speed | modular | total |
 |------------|--------------|----------|----------------|---------|-------|
