@@ -78,3 +78,26 @@ prioritized objectives
 |portable|0|***|1|0|1|
 |cleaning speed|0|0|***|0|0|
 |modular|1|0|1|***|2|
+
+
+Problem definition version 1.1
+Build an automatic whiteboard cleaning device that can clean the board efficiently and within less time. The device should be portable and modular.
+CONSTRAINTS
+1.	It should cost within ₹4000.
+2.	The size of the duster should be small.
+3.	it should be able to use with different sized boards
+4.	It should be able to clean the board completely.
+5.	It should be able to operate through a switch or a button.
+6.	If should be reliable
+
+Problem definition version 1.2
+Build an automatic whiteboard cleaning device that can clean the board efficiently and within less time. The device should be portable and modular. The device should not cost more than RS 4000. The device should be able to clean the board in a single step.
+FUNCTIONS
+1.	Read user input.
+2.	Clean the board.
+3.	Indicate the completion of the process
+Problem definition version 1.3
+Build a machine that cleans the whiteboards automatically. The machine should be modular i.e able to use it with any board, portable, and reliable. It should be convenient use. It should be able to clean the board efficiently and at a faster rate. It should not cost more than ₹4000. It should be controlled by a switch and it should indicate when the process is complete.
+ 
+
+
