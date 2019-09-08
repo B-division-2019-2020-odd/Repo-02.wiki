@@ -74,3 +74,7 @@ prioritized objectives
 
 | objectives | perform task | portable | cleaning speed | modular | total |
 |------------|--------------|----------|----------------|---------|-------|
+|cleaning efficiency|***|1|1|1|3|
+|portable|0|***|1|0|1|
+|cleaning speed|0|0|***|0|0|
+|modular|1|0|1|***|2|
