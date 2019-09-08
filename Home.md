@@ -44,3 +44,8 @@ RACK AND PINION
 A rack and pinion is a type of linear actuator that comprises a circular gear (the pinion) engaging a linear gear (the rack), which operate to translate rotational motion into linear motion. Driving the pinion into rotation causes the rack to be driven linearly. Driving the rack linearly will cause the pinion to be driven into a rotation.
 5.DUSTER
  
+## PROBLEM DEFINATION# 
+
+
+
+      
