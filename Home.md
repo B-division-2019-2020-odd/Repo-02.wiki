@@ -4,14 +4,17 @@ Automated White board cleaner
 The system is designed to save a lot of time and unnecessary effort needed in cleaning boards. It is designed to clean boards in a less than half the time required to clean the blackboard/whiteboard by a human.
  
 In today's generation the time is very crucial,so all are searching for shortcuts in that case automatic white board cleaner is also helps in saving the time,because cleaning of white board or black board consumes lot amount of time while teaching. so our purpose of automatic white board cleaner is to save the time and clean the board with pressing just a button,which will clean the board as quick as possible.
- 
+![WBC](https://66.media.tumblr.com/tumblr_mbqz47Mbjt1rpydpj.jpg)
 ABSTRACT
 Automatically whiteboard cleaner is used to reduce human effort.As of in many education system the students are said to clean or either the sir/teacher is involved in doing this work.So above design of machine.The above machine has many different ways of working.It works on many ways like manual handling,IR REMOTE,automatic by sensor
+![WBC1](https://www.staples-3p.com/s7/is/image/Staples/sp37726958_sc7?wid=512&hei=512)
 1 . Gathering Pertinent Information
-vi53 edited this page 3 days ago · 29 revisions
+![WBC2](https://ultrasonicmachines.com/wp-content/uploads/2013/02/B-136-Baby-3.jpg)
+vi53 edited this page 3 days ago · 29 revisions![WBC3](https://www.kugellager-express.de/media/image/product/6942/lg/deep-groove-ball-bearing-6415-open-75x190x45-mm.jpg)
 # AUTOMATIC WHITEBOARD CLEANER
 AUTOMATIC WHITEBOARD CLEANER https://github.com/D-Division-2019-2020-Odd/Repo-04/wiki/_new
 AIM OF OUR PROJECT
+
 The main aim of our project is to save energy and time. In earlier days writing is done on the sand, slate, walls, and chalkboard . its highly impossible to spend our time always in cleaning the board and absorbing dust. Instead of this, we can use automatic board cleaner
 INTRODUCTION
 In earlier days blackboards are used in classrooms for teaching, which generates a fair amount of dust, which causes respiratory problems to some people. To overcome this problem nowadays WHITE-BOARDS are used in most of the educational institutes. Nowadays most of the educational institutes use whiteboards as a writing medium. 
@@ -31,6 +34,7 @@ Sl.No	Component	Mechanism/working principle	Link
 ##1.mounting system: typically whiteboards are mounted to walls using mounting brackets and screws, in our project also we use these to set up our machine. On either side of the board, all other mechanical parts get support from it.
  
 2.Electric linear actuator
+![WBC4](https://rukminim1.flixcart.com/image/704/704/jgtq3rk0/learning-toy/k/f/3/12-volt-dc-motor-and-1-pcs-9-volts-hw-battery-and-1-pc-connector-original-imaf2uvxudjnyh6r.jpeg?q=70)
  
 Linear electric actuators are used to create linear motion, are usually comprised of an electric motor and a control system that converts electrical energy into torque. These mechanisms can be used to create very precise movements. For example, the rotary motion of an electric motor can be used to create precise linear motion through the use of a screw and nut assembly within a fixed housing. The motor rotates a screw within the housing causing the nut to move linearly along the threads.
 3.DC GEAR MOTOR
@@ -40,15 +44,18 @@ DC Geared motor can be defined as an extension of DC motor which already had its
  
 A bearing is a machine element that constrains relative motion to only the desired and reduces friction between moving parts. The design of bearing may, for example, provide for free linear movement of the moving part or free rotation around a fixed axis, or it may prevent a motion by controlling the vectors of normal forces that bear on the moving parts.
 RACK AND PINION
- 
+ ![WBC5](https://5.imimg.com/data5/FG/LA/MY-9898070/rack-and-pinion-gear-set-500x500.png)
 A rack and pinion is a type of linear actuator that comprises a circular gear (the pinion) engaging a linear gear (the rack), which operate to translate rotational motion into linear motion. Driving the pinion into rotation causes the rack to be driven linearly. Driving the rack linearly will cause the pinion to be driven into a rotation.
 5.DUSTER
+![WBC6](https://3.imimg.com/data3/LN/EE/MY-5653506/white-board-duster-250x250.jpg)
  
 ## PROBLEM DEFINATION### 
 
 ### 1.Need statement:"Automatic Whiteboard cleaner".
 ### 2.Designers:VIKAS,BASVANAGOUDA,PRIYANKA,GAGAN
 ### 3.Client:SANJEEV SIR
+
+
 ### 4.User:Teachers 
    
 |SI.no|Questions  | Answers |   O   |   F   |   c  |
@@ -97,6 +104,9 @@ FUNCTIONS
 3.	Indicate the completion of the process
 Problem definition version 1.3
 Build a machine that cleans the whiteboards automatically. The machine should be modular i.e able to use it with any board, portable, and reliable. It should be convenient use. It should be able to clean the board efficiently and at a faster rate. It should not cost more than ₹4000. It should be controlled by a switch and it should indicate when the process is complete.
+
  
+
+
 
 
