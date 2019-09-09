@@ -106,7 +106,7 @@ Problem definition version 1.3
 Build a machine that cleans the whiteboards automatically. The machine should be modular i.e able to use it with any board, portable, and reliable. It should be convenient use. It should be able to clean the board efficiently and at a faster rate. It should not cost more than ₹4000. It should be controlled by a switch and it should indicate when the process is complete.
 
  
-
+[white board cleaner](https://youtu.be/j5ORpB_jUCE)
 
 
 
