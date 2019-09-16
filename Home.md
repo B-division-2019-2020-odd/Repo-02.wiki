@@ -15,9 +15,7 @@
 |where should be white board cleaning machine should be fixed?|on the front the board|O|--|--|
 |what time it takes to clean the white board?|1 minute|--|--|C|
 |maximum weight of the white board?|10 kg|--|--|C|
-|how should be it work? (electrical/mechanical)|electrically|--|F|--|
 |it should be able to clean black board or not?|no|O|--|--|
-|what material should be used?|sponge|O|--|--|
 |what does other features accepted?|no|O|--|--|
 |how should be the device interact with the teacher?|by the user input the output must be good manner|--|F|--|
 |what kind of material can be used to make machine more colourfull?|LED|--|F|--|
@@ -53,7 +51,7 @@
 
 4.weight of the white board to be within 10kg.
 
-## PRIORITIZED OBJECTIVES
+## PCC
 
 |objectives |perform task |portable |cleaning speed |modular |total |
 |-----------|-------------|---------|---------------|--------|------|
