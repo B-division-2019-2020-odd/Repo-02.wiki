@@ -35,7 +35,7 @@
 
 1.machine should be clean the white board clearly and properly.
 
-2.machine to be entertain user
+2.components required for the motion of brushes.
 
 3.liquid agents are used to clean the white board.
 
