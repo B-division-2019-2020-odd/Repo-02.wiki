@@ -35,7 +35,7 @@
 
 1.machine should be clean the white board clearly and properly.
 
-2.it should clean the white board within 1 minute.
+2.machine to be entertain user
 
 3.liquid agents are used to clean the white board.
 
@@ -43,11 +43,11 @@
 
 ### CONSTRAINTS:-
 
-1.the cost of machine is to be done within the given budget.
+1.the cost of machine is to be done within RS.4000
 
-2.the size of machine to be (2*2).
+2.the size of machine to be (2*3)
 
-3.the shape of machine to be rectangle.
+3.it should clean the board within 1 minute
 
 4.weight of the white board to be within 10kg.
 
