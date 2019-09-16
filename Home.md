@@ -17,7 +17,7 @@
 |maximum weight of the white board?|10 kg|--|--|C|
 |it should be able to clean black board or not?|no|O|--|--|
 |what does other features accepted?|no|O|--|--|
-|how should be the device interact with the teacher?|by the user input the output must be good manner|--|F|--|
+|how should be the device interact with the teacher?|Wireless|--|F|--|
 |what kind of material can be used to make machine more colourfull?|LED|--|F|--|
 |can machine be a entertrained?|no|--|F|--|
 
