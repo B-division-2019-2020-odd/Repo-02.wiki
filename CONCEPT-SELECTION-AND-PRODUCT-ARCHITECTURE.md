@@ -2,6 +2,30 @@
 
 ## BELOW ARE IDENTIFIED AND PRIORITIZED OBJECTIVES
 
-1.### safety
+### 1.Safety
+### 2.Durable
+### 3.Portability
+### 4.Ease to use
+### 5.Cost
 
+## 1.Assigning the weightage for the stated objectives
+|Objectives |Weightage |
+|-----------|----------|
+|Safety |7|
+|Durable|9|
+|Portability|8|
+|Ease to use|4|
+|Cost|6|
 
+## 2.PUGH chart
+
+|objectives|weightage|design idea 1|design idea 2|design idea 3|design idea 4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|safety|7|DATUM|+|+|+|
+|durable|9|DATUM|+|-|-|
+|portability|8|DATUM|+|-|+|
+|ease to use|4|DATUM|++|+|-|
+|cost|6|DATUM||-|+|-|
+| +SCORE||33|22|16|
+| -SCORE||-6|-17|-23|
+|TOTAL||27|5|-7|
