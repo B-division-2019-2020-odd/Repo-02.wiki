@@ -59,3 +59,9 @@
 |Cost|-6|Due to the use of wiper motors and sprinklers it may cost more|
 |Portability|8|Moving capacity of wiper motor is high since more weightage is given to portability|
 |Ease to use|16|The design of the machine is friendly to the user|
+
+
+
+
+
+![](https://github.com/B-division-2019-2020-odd/Repo-02/blob/master/222.jpg)
