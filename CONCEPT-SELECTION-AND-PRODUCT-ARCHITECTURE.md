@@ -47,3 +47,11 @@
 |Cost|-6|Because the cost of motors and other parts can cost more|
 |Portability|8|The motors can rotate fast and easily|
 |Ease to use|-8|Just by switching on the button it works|
+
+Design idea 3
+|objectives |score given |justification |
+|-----------|------------|--------------|
+|Safety|8|Because of safety of the user we give more weightage to safety by using wiper motor|
+|Durable|9|we give more weightage to durability due to speed work of wiper motor|
+|Cost|-6|Due to the use of wiper motors and sprinklers it may cost more|
+|Portability|8|
