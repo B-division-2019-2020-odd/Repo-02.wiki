@@ -38,3 +38,12 @@
 |Cost|6|No use of parts such as gears,wooden box|
 |Portability|-8|There may be change in the path of wheel from the track|
 |Ease to use|8|Due to presence of wheel and track mechanism it cleans the white board at a faster rate| 
+
+## Design idea 2
+|objectives |score given |justification |
+|-----------|------------|--------------|
+|Safety|8|There is no any sharp material and all the components are fixed inside the wooden box|
+|Durable|-9|In this design the motor are not more durable because they can off in any time|
+|Cost|-6|Because the cost of motors and other parts can cost more|
+|Portability|8|The motors can rotate fast and easily|
+|Ease to use|-8|Just by switching on the button it works|
