@@ -26,6 +26,10 @@
 |Cost|6|+|-|-|Datum|
 |Portability|8|-|+|+|Datum|
 |Ease to use|8|+|-|++|Datum|
+|+score|***|22|16|33|0|
+|-score|***|-17|-23|-6|0|
+|Total score|***|5|-7|27|0|
+
 
 ## Design idea 1
 |objectives |score given |justification |
