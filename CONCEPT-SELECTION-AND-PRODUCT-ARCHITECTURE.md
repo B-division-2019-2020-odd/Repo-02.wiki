@@ -49,9 +49,11 @@
 |Ease to use|-8|Just by switching on the button it works|
 
 Design idea 3
+
 |objectives |score given |justification |
 |-----------|------------|--------------|
 |Safety|8|Because of safety of the user we give more weightage to safety by using wiper motor|
 |Durable|9|we give more weightage to durability due to speed work of wiper motor|
 |Cost|-6|Due to the use of wiper motors and sprinklers it may cost more|
-|Portability|8|
+|Portability|8|Moving capacity of wiper motor is high since more weightage is given to portability|
+|Ease to use|16|The design of the machine is friendly to the user|
