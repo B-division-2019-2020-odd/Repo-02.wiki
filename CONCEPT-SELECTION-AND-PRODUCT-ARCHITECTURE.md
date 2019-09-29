@@ -1,4 +1,4 @@
-# CONCEPT SELECTION AND PRODUCT ARCHITECTURE
+##  CONCEPT SELECTION AND PRODUCT ARCHITECTURE
 
 ## BELOW ARE IDENTIFIED AND PRIORITIZED OBJECTIVES
 
@@ -30,6 +30,7 @@
 |-score|***|-17|-23|-6|0|
 |Total score|***|5|-7|27|0|
 
+## Justification
 
 ## Design idea 1
 |objectives |score given |justification |
