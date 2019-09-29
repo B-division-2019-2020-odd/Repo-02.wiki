@@ -29,3 +29,7 @@
 | +SCORE||33|22|16|
 | -SCORE||-6|-17|-23|
 |TOTAL||27|5|-7|
+
+
+|objectives |score given |justification |
+|-----------|------------|--------------|
