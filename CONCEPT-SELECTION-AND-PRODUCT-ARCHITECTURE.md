@@ -48,7 +48,7 @@
 |Portability|8|The motors can rotate fast and easily|
 |Ease to use|-8|Just by switching on the button it works|
 
-Design idea 3
+## Design idea 3
 
 |objectives |score given |justification |
 |-----------|------------|--------------|
