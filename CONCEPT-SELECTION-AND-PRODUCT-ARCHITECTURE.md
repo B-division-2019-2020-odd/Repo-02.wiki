@@ -35,4 +35,6 @@
 |-----------|------------|--------------|
 |safety|8|There is no any such material used which can harm to white board and user|
 |Durable|-9|After the use of battery for long time it may drain|
-|Cost|6|No use of parts such as gears,wooden box| 
+|Cost|6|No use of parts such as gears,wooden box|
+|Portability|-8|There may be change in the path of wheel from the track|
+|Ease to use|8|Due to presence of wheel and track mechanism it cleans the white board at a faster rate| 
