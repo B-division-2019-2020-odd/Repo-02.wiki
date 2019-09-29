@@ -21,7 +21,11 @@
 
 |objectives|weightage|design idea 1|design idea 2|design idea 3|design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|safety|+
+|safety|8|+|+|+|Datum|
+|Durable|9|-|-|-|Datum|
+|Cost|6|+|-|-|Datum|
+|Portability|8|-|+|+|Datum|
+|Ease to use|8|+|-|++|Datum|
 
 ## Design idea 1
 |objectives |score given |justification |
