@@ -30,6 +30,9 @@
 | -SCORE||-6|-17|-23|
 |TOTAL||27|5|-7|
 
-
+## Design idea 1
 |objectives |score given |justification |
 |-----------|------------|--------------|
+|safety|8|There is no any such material used which can harm to white board and user|
+|Durable|-9|After the use of battery for long time it may drain|
+|Cost|6|No use of parts such as gears,wooden box| 
