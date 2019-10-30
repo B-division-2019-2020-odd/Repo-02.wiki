@@ -1,0 +1,1 @@
+![](https://github.com/B-division-2019-2020-odd/Repo-02/blob/master/WHITE%20BOARD%20FINAL%20ASSEMBLY.PNG?raw=true)
