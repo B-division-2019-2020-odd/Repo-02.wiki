@@ -12,3 +12,8 @@
 |data interaction|0|1|
 |material interaction|0|0|
 |spatial integration|0|1|
+
+### subsystem 1 and 2 are two intependent subsystems.so ther will be no interactions.
+
+
+## program
