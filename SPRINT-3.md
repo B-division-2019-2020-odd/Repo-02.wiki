@@ -1,5 +1,8 @@
 # SUBSYSTEM 3:SPRINKLER
 
+![](https://github.com/B-division-2019-2020-odd/Repo-02/blob/master/Sprinkler.jpg)
+
+
 ## FABRICATION PLAN
 
 ### The fabrication plan of this subsystem used is sprinkler motor for sprinkling solution on the board.which works on battery and controlled by button.
