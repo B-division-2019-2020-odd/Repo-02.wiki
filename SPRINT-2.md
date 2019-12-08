@@ -15,5 +15,5 @@
 |material interaction|0|0|
 |spatial interaction|0|1|
 
-There is no interaction between 2 subsystems.they both work individually.
+### There is no interaction between 2 subsystems.they both work individually.
 
