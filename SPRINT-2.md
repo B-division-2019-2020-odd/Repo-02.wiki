@@ -9,6 +9,7 @@
 ## INTERACTION ASPECT DETAILS
 
 |-|SUBSYSTEM 1|SUBSYSTEM 2|
+|-|-----------|-----------|
 |energy interaction|0|0|
 |data interaction
 
