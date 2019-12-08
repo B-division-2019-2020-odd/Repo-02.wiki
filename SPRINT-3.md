@@ -15,3 +15,5 @@
 |data interaction|0|1|
 |material interaction|0|0|
 |spatial interaction|0|1|
+
+There is interaction between subsystem 1 and 3.when sprinkler is on the wiper starts it's motion.so there is interaction.
