@@ -5,3 +5,6 @@
 ## FABRICATION PLAN
 ### The fabrication of this subsystem involves the usage of servo motor for the movement of wiper.which works on 5v supply.which is integrated with aurdino microcontroller.
 
+## INTERACTION ASPECT DETAILS
+|- |SUBSYSTEM 1 |SUBSYSTEM 2|
+|--|------------|-----------|
